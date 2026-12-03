@@ -1,0 +1,209 @@
+[
+  {
+    "file": "hero-2.jpg",
+    "query": "hero",
+    "title": "File:Eiffel Tower 2018, Paris.jpg",
+    "author": "Nora Mahfouf",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_2018,_Paris.jpg"
+  },
+  {
+    "file": "hero-3.jpg",
+    "query": "hero",
+    "title": "File:Pont Alexandre-III & Eiffel Tower (29051534824).jpg",
+    "author": "Chris",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pont_Alexandre-III_%26_Eiffel_Tower_(29051534824).jpg"
+  },
+  {
+    "file": "louvre-1.jpg",
+    "query": "louvre",
+    "title": "File:Louvre Pyramid and Cour Napoléon in Paris, July 2026 03.jpg",
+    "author": "Dev Jadiya",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Louvre_Pyramid_and_Cour_Napol%C3%A9on_in_Paris,_July_2026_03.jpg"
+  },
+  {
+    "file": "louvre-3.jpg",
+    "query": "louvre",
+    "title": "File:North facade of the Denon Wing & Louvre Pyramid, 1 May 2018.jpg",
+    "author": "Pedro Szekely from Los Angeles, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:North_facade_of_the_Denon_Wing_%26_Louvre_Pyramid,_1_May_2018.jpg"
+  },
+  {
+    "file": "montmartre-1.jpg",
+    "query": "montmartre",
+    "title": "File:Paris - Basilique du Sacré-Cœur de Montmartre - 2025-09-30 23-31-57 001.jpg",
+    "author": "Giò Terra (Terragio67)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre_-_2025-09-30_23-31-57_001.jpg"
+  },
+  {
+    "file": "lavender-1.jpg",
+    "query": "lavender",
+    "title": "File:Lavender fields of Valensole, 2019.jpg",
+    "author": "Grafixart-Photo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lavender_fields_of_Valensole,_2019.jpg"
+  },
+  {
+    "file": "lavender-4.jpg",
+    "query": "lavender",
+    "title": "File:Lavender field in Valensole.jpg",
+    "author": "Einaz80",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lavender_field_in_Valensole.jpg"
+  },
+  {
+    "file": "avignon-1.jpg",
+    "query": "avignon",
+    "title": "File:Saint-benezet in southeastern France.jpg",
+    "author": "Chiugoran",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-benezet_in_southeastern_France.jpg"
+  },
+  {
+    "file": "nice-1.jpg",
+    "query": "nice",
+    "title": "File:Nice-night-view-with-blurred-cars 1200x900.jpg",
+    "author": "W. M. Connolley",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nice-night-view-with-blurred-cars_1200x900.jpg"
+  },
+  {
+    "file": "nice-2.jpg",
+    "query": "nice",
+    "title": "File:Promenade des Anglais (Nice), France.jpg",
+    "author": "Uhooep",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_France.jpg"
+  },
+  {
+    "file": "nice-3.jpg",
+    "query": "nice",
+    "title": "File:Promenade des Anglais (Nice), plage.jpg",
+    "author": "Uhooep",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_plage.jpg"
+  },
+  {
+    "file": "cannes-1.jpg",
+    "query": "cannes",
+    "title": "File:Boats in Cannes Harbour - panoramio.jpg",
+    "author": "Xomex",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boats_in_Cannes_Harbour_-_panoramio.jpg"
+  },
+  {
+    "file": "cheese-2.jpg",
+    "query": "cheese",
+    "title": "File:Cheese platter, french style (42231088730).jpg",
+    "author": "Ella Olsson from Stockholm, Sweden",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheese_platter,_french_style_(42231088730).jpg"
+  },
+  {
+    "file": "croissant-1.jpg",
+    "query": "croissant",
+    "title": "File:Two croissants on a plate (7326367390).jpg",
+    "author": "Scott Dexter from Brooklyn, US",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_croissants_on_a_plate_(7326367390).jpg"
+  },
+  {
+    "file": "tgv-2.jpg",
+    "query": "tgv",
+    "title": "File:SNCF TGV Duplex Cize-Bolozon.jpg",
+    "author": "Kabelleger / David Gubler",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SNCF_TGV_Duplex_Cize-Bolozon.jpg"
+  },
+  {
+    "file": "montsmichel-2.jpg",
+    "query": "montsmichel",
+    "title": "File:Mont St Michel at sunrise.jpg",
+    "author": "Lynx1211",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_at_sunrise.jpg"
+  },
+  {
+    "file": "chateau-2.jpg",
+    "query": "chateau",
+    "title": "File:North-west facade of the Castle of Chambord 11.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:North-west_facade_of_the_Castle_of_Chambord_11.jpg"
+  },
+  {
+    "file": "grapes-3.jpg",
+    "query": "grapes",
+    "title": "File:Grapes de raisin rouge à Montmélian au matin (septembre 2021).JPG",
+    "author": "Florian Pépellin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grapes_de_raisin_rouge_%C3%A0_Montm%C3%A9lian_au_matin_(septembre_2021).JPG"
+  },
+  {
+    "file": "calanques-2.jpg",
+    "query": "calanques",
+    "title": "File:Les calanques de Marseille (Ifremer 00737-84905 - 41267).jpg",
+    "author": "Olivier Dugornay",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Les_calanques_de_Marseille_(Ifremer_00737-84905_-_41267).jpg"
+  },
+  {
+    "file": "cafe-1.jpg",
+    "query": "cafe",
+    "title": "File:Terrace cafe, Rue de Buci, Paris July 2010.jpg",
+    "author": "zoetnet",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Terrace_cafe,_Rue_de_Buci,_Paris_July_2010.jpg"
+  },
+  {
+    "file": "market-1.jpg",
+    "query": "market",
+    "title": "File:Market Aix-en-Provence 20100828 Soap of Provence.jpg",
+    "author": "Georges Seguin (Okki)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Market_Aix-en-Provence_20100828_Soap_of_Provence.jpg"
+  },
+  {
+    "file": "market-2.jpg",
+    "query": "market",
+    "title": "File:Market Aix-en-Provence 20100828 Nougat.jpg",
+    "author": "Georges Seguin (Okki)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Market_Aix-en-Provence_20100828_Nougat.jpg"
+  },
+  {
+    "file": "market-3.jpg",
+    "query": "market",
+    "title": "File:Market Aix-en-Provence 20100828 Olives.jpg",
+    "author": "Georges Seguin (Okki)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Market_Aix-en-Provence_20100828_Olives.jpg"
+  }
+]

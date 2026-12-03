@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты и обратная связь | Bonjour, France</title>
+  <meta name="description" content="Напишите нам: форма отзыва, e-mail, адрес и карта. Ответим на вопросы о маршруте по Франции.">
+  <meta property="og:title" content="Контакты и обратная связь | Bonjour, France">
+  <meta property="og:description" content="Напишите нам: форма отзыва, e-mail, адрес и карта. Ответим на вопросы о маршруте по Франции.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/index-hero.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Bonjour, France — на главную"><span class="logo-mark" aria-hidden="true">B</span><span class="logo-text"><strong>Bonjour, France</strong><small>путеводитель по стране</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="paris.html">Париж</a>
+      <a href="provence.html">Прованс</a>
+      <a href="cote-d-azur.html">Лазурный берег</a>
+      <a href="cuisine.html">Кухня</a>
+      <a href="route.html">Маршрут</a>
+      <a href="contacts.html" class="is-active" aria-current="page">Контакты</a>
+    </nav>
+  </div>
+</header>
+  <main id="main">
+<section class="page-hero">
+    <img src="assets/img/contacts-header.jpg" alt="Терраса парижского кафе" fetchpriority="high" style="object-position:center">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> <span aria-hidden="true">/</span> <span aria-current="page">Контакты</span></nav>
+      <p class="kicker kicker--light">Обратная связь</p>
+      <h1>Напишите нам</h1>
+      <p class="page-hero-lede">Вопрос по маршруту, совет или просто отзыв — мы читаем всё и отвечаем в течение дня.</p>
+      <ul class="meta-chips"><li>Ответ в течение дня</li><li>На русском и французском</li><li>Екатеринбург</li></ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <form class="form reveal" id="feedback-form" novalidate>
+          <p class="kicker">Отзыв</p>
+          <h2>Оставить отзыв</h2>
+          <p>Расскажите, что помогло в поездке, а чего не хватило на сайте. Это помогает делать путеводитель лучше.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="topic">Тема</label>
+            <select id="topic" name="topic">
+              <option value="вопрос по маршруту">Вопрос по маршруту</option>
+              <option value="отзыв о сайте">Отзыв о сайте</option>
+              <option value="совет или уточнение">Совет или уточнение</option>
+              <option value="сотрудничество">Сотрудничество</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" placeholder="Пара слов о поездке или вопрос..." required></textarea>
+          </div>
+          <label class="checkbox">
+            <input type="checkbox" name="consent" id="consent" required>
+            <span>Согласен на обработку персональных данных для ответа на обращение.</span>
+          </label>
+          <button class="btn btn--accent btn--form" type="submit">Отправить отзыв</button>
+          <p class="form-note">Кнопка откроет ваш почтовый клиент с готовым черновиком письма на hello@bonjour-france.ru. Отправлять его нужно вручную — ничего не уходит автоматически.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note" id="feedback">Если удобнее написать напрямую — <a href="mailto:hello@bonjour-france.ru">hello@bonjour-france.ru</a>.</p>
+        </form>
+
+        <div class="reveal">
+          <p class="kicker">Контакты</p>
+          <h2>Где нас найти</h2>
+          <p>Мы отвечаем на письма в будни. Если вопрос срочный — напишите, постараемся ответить быстрее: так останется история переписки.</p>
+          <dl class="contact-list">
+            <li>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:hello@bonjour-france.ru">hello@bonjour-france.ru</a></dd>
+            </li>
+            <li>
+              <dt>Адрес</dt>
+              <dd>Екатеринбург, ул. Малышева, 51, офис 410</dd>
+            </li>
+            <li>
+              <dt>Часы работы</dt>
+              <dd>Пн–Пт, 10:00–19:00 (МСК+2)</dd>
+            </li>
+            <li>
+              <dt>Карта</dt>
+              <dd><a href="https://yandex.ru/maps/?ll=60.614700%2C56.836600&z=17&pt=60.614700,56.836600" target="_blank" rel="noopener">Открыть в Яндекс Картах →</a></dd>
+            </li>
+          </dl>
+          <div class="map-wrap" id="map">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=60.6045%2C56.8300%2C60.6250%2C56.8420&layer=mapnik&marker=56.8366%2C60.6147" title="Офис Bonjour, France на карте Екатеринбурга" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p class="table-note">Сайт сделан как учебный проект по веб-разработке. Мы не продаём туры — только делимся маршрутами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand">
+    <div class="container">
+      <div class="split split--center">
+        <div class="reveal">
+          <p class="kicker">О проекте</p>
+          <h2>Как мы делали этот сайт</h2>
+          <p>«Bonjour, France» — учебный проект: семь страниц, собственный маршрут, фотографии с Викисклада и видео, снятое путешественниками.</p>
+          <p>Мы старались писать только о том, что проверили или нашли в надёжных источниках. Цены и расписания меняются — перед поездкой сверяйтесь с официальными сайтами музеев и перевозчиков.</p>
+        </div>
+        <div class="reveal">
+          <div class="note">
+            <p><strong>Нашли ошибку?</strong> Напишите на <a href="mailto:hello@bonjour-france.ru">hello@bonjour-france.ru</a> — исправим и поблагодарим.</p>
+            <p>А если сайт помог собрать чемодан — оставьте отзыв в форме выше. Нам правда важно.</p>
+          </div>
+        </div>
+      </div>
+      <div class="container" style="padding:0;margin-top:34px">
+        <details class="credits" id="credits"><summary>Источники фотографий и лицензии</summary><p class="small">Все снимки взяты с Викисклада и используются по свободным лицензиям. Видео: Yann Caradec, CC BY-SA 2.0.</p><ul><li><a href="https://commons.wikimedia.org/wiki/File:Eiffel_Tower_2018,_Paris.jpg" target="_blank" rel="noopener">Eiffel Tower 2018, Paris.jpg</a> — Nora Mahfouf, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Pont_Alexandre-III_%26_Eiffel_Tower_(29051534824).jpg" target="_blank" rel="noopener">Pont Alexandre-III &amp; Eiffel Tower (29051534824).jpg</a> — Chris, CC BY-SA 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Louvre_Pyramid_and_Cour_Napol%C3%A9on_in_Paris,_July_2026_03.jpg" target="_blank" rel="noopener">Louvre Pyramid and Cour Napoléon in Paris, July 2026 03.jpg</a> — Dev Jadiya, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:North_facade_of_the_Denon_Wing_%26_Louvre_Pyramid,_1_May_2018.jpg" target="_blank" rel="noopener">North facade of the Denon Wing &amp; Louvre Pyramid, 1 May 2018.jpg</a> — Pedro Szekely from Los Angeles, USA, CC BY-SA 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Paris_-_Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre_-_2025-09-30_23-31-57_001.jpg" target="_blank" rel="noopener">Paris - Basilique du Sacré-Cœur de Montmartre - 2025-09-30 23-31-57 001.jpg</a> — Giò Terra (Terragio67), CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Lavender_fields_of_Valensole,_2019.jpg" target="_blank" rel="noopener">Lavender fields of Valensole, 2019.jpg</a> — Grafixart-Photo, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Lavender_field_in_Valensole.jpg" target="_blank" rel="noopener">Lavender field in Valensole.jpg</a> — Einaz80, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Saint-benezet_in_southeastern_France.jpg" target="_blank" rel="noopener">Saint-benezet in southeastern France.jpg</a> — Chiugoran, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Nice-night-view-with-blurred-cars_1200x900.jpg" target="_blank" rel="noopener">Nice-night-view-with-blurred-cars 1200x900.jpg</a> — W. M. Connolley, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_France.jpg" target="_blank" rel="noopener">Promenade des Anglais (Nice), France.jpg</a> — Uhooep, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_(Nice),_plage.jpg" target="_blank" rel="noopener">Promenade des Anglais (Nice), plage.jpg</a> — Uhooep, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Boats_in_Cannes_Harbour_-_panoramio.jpg" target="_blank" rel="noopener">Boats in Cannes Harbour - panoramio.jpg</a> — Xomex, CC BY 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Cheese_platter,_french_style_(42231088730).jpg" target="_blank" rel="noopener">Cheese platter, french style (42231088730).jpg</a> — Ella Olsson from Stockholm, Sweden, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Two_croissants_on_a_plate_(7326367390).jpg" target="_blank" rel="noopener">Two croissants on a plate (7326367390).jpg</a> — Scott Dexter from Brooklyn, US, CC BY-SA 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:SNCF_TGV_Duplex_Cize-Bolozon.jpg" target="_blank" rel="noopener">SNCF TGV Duplex Cize-Bolozon.jpg</a> — Kabelleger / David Gubler, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Mont_St_Michel_at_sunrise.jpg" target="_blank" rel="noopener">Mont St Michel at sunrise.jpg</a> — Lynx1211, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:North-west_facade_of_the_Castle_of_Chambord_11.jpg" target="_blank" rel="noopener">North-west facade of the Castle of Chambord 11.jpg</a> — Krzysztof Golik, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Grapes_de_raisin_rouge_%C3%A0_Montm%C3%A9lian_au_matin_(septembre_2021).JPG" target="_blank" rel="noopener">Grapes de raisin rouge à Montmélian au matin (septembre 2021).JPG</a> — Florian Pépellin, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Les_calanques_de_Marseille_(Ifremer_00737-84905_-_41267).jpg" target="_blank" rel="noopener">Les calanques de Marseille (Ifremer 00737-84905 - 41267).jpg</a> — Olivier Dugornay, CC BY 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Terrace_cafe,_Rue_de_Buci,_Paris_July_2010.jpg" target="_blank" rel="noopener">Terrace cafe, Rue de Buci, Paris July 2010.jpg</a> — zoetnet, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Market_Aix-en-Provence_20100828_Soap_of_Provence.jpg" target="_blank" rel="noopener">Market Aix-en-Provence 20100828 Soap of Provence.jpg</a> — Georges Seguin (Okki), CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Market_Aix-en-Provence_20100828_Nougat.jpg" target="_blank" rel="noopener">Market Aix-en-Provence 20100828 Nougat.jpg</a> — Georges Seguin (Okki), CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Market_Aix-en-Provence_20100828_Olives.jpg" target="_blank" rel="noopener">Market Aix-en-Provence 20100828 Olives.jpg</a> — Georges Seguin (Okki), CC BY-SA 3.0</li></ul></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="next reveal">
+        <div>
+          <p>Вернуться к началу</p>
+          <a class="next-link" href="index.html">Главная страница путеводителя →</a>
+        </div>
+        <a class="btn btn--outline" href="route.html">Маршрут на 7 дней</a>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="index.html" aria-label="Bonjour, France — на главную"><span class="logo-mark" aria-hidden="true">B</span><span class="logo-text"><strong>Bonjour, France</strong><small>путеводитель по стране</small></span></a>
+      <p>Авторский путеводитель по Франции: маршруты, города и вкусы без лишней суеты. Учебный проект.</p>
+    </div>
+    <div>
+      <h3>Разделы</h3>
+      <ul><li><a href="index.html">Главная</a></li>
+<li><a href="paris.html">Париж</a></li>
+<li><a href="provence.html">Прованс</a></li>
+<li><a href="cote-d-azur.html">Лазурный берег</a></li>
+<li><a href="cuisine.html">Кухня</a></li>
+<li><a href="route.html">Маршрут</a></li>
+<li><a href="contacts.html">Контакты</a></li></ul>
+    </div>
+    <div>
+      <h3>Контакты</h3>
+      <ul>
+        <li><a href="mailto:hello@bonjour-france.ru">hello@bonjour-france.ru</a></li>
+        <li><a href="contacts.html#map">Екатеринбург, ул. Малышева, 51</a></li>
+        <li><a href="https://yandex.ru/maps/?ll=60.614700%2C56.836600&z=17&pt=60.614700,56.836600" target="_blank" rel="noopener">Мы на карте</a></li>
+        <li><a href="contacts.html#feedback">Оставить отзыв</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>О проекте</h3>
+      <p class="small">Фотографии и видео — Wikimedia Commons. Авторы и лицензии указаны на странице контактов.</p>
+      <p><a href="contacts.html#credits">Авторы материалов</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Bonjour, France. Учебный проект.</p>
+    <p><a href="#top">Наверх ↑</a></p>
+  </div>
+</footer>
+  <a class="to-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
